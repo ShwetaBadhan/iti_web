@@ -11,7 +11,7 @@
                 <div class="row">
                     <div class="col-12">
                         <div class="breadcrumb__content">
-                            <h3 class="title">Blog Details</h3>
+                            <h3 class="title">{{ $blog->title }}</h3>
                             <nav class="breadcrumb">
                                 <span property="itemListElement" typeof="ListItem">
                                     <a href="{{ route('home') }}">Home</a>
