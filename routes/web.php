@@ -51,7 +51,7 @@ Route::get('/terms-conditions', [HomeController::class, 'terms'])->name('terms-c
 Route::get('/privacy-policy', [HomeController::class, 'privacy'])->name('privacy-policy');
 Route::get('/our-courses', [HomeController::class, 'courses'])->name('our-courses');
 Route::get('/our-blogs', [HomeController::class, 'blogs'])->name('our-blogs');
-Route::get('/blog/{slug}', [HomeController::class, 'blogDetails'])->name('blog.details');
+Route::get('/blog-details/{slug}', [HomeController::class, 'blogDetails'])->name('blog-details');
 Route::post('/contact-submit', [ContactController::class, 'submit'])->name('contact.submit');
 Route::get('/search-result', [ResultController::class, 'searchResult'])->name('search.result');
 

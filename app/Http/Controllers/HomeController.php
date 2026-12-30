@@ -126,11 +126,22 @@ class HomeController extends Controller
     }
 
     public function blogDetails($slug)
-    {
-        $blog = Blog::where('slug', $slug)->where('status', true)->firstOrFail();
-        $data = array_merge($this->getGlobalData(), [
-            'blog' => $blog,
-        ]);
-        return view('pages.blog-details', $data);
-    }
+{
+    // Current blog post fetch karein
+    $blog = Blog::where('slug', $slug)->where('status', true)->firstOrFail();
+    
+   
+    $latestBlogs = Blog::where('slug', '!=', $slug)
+                       ->where('status', true)
+                       ->latest()
+                       ->take(4)
+                       ->get();
+
+    $data = array_merge($this->getGlobalData(), [
+        'blog' => $blog,
+        'latestBlogs' => $latestBlogs, 
+    ]);
+    
+    return view('pages.blog-details', $data);
+}
 }

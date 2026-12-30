@@ -51,25 +51,25 @@
     @if (isset($settings) && $settings->favicon)
         <link rel="shortcut icon" type="image/x-icon" href="{{ asset('storage/' . $settings->favicon) }}">
     @else
-        <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+        <link rel="shortcut icon" type="image/x-icon" href="https://www.ambedkariti.com/assets/img/favicon.png">
     @endif
 
     <!-- CSS here -->
-    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/animate.min.css">
-    <link rel="stylesheet" href="assets/css/magnific-popup.css">
-    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
-    <link rel="stylesheet" href="assets/css/flaticon-skillgro.css">
-    <link rel="stylesheet" href="assets/css/flaticon-skillgro-new.css">
-    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-    <link rel="stylesheet" href="assets/css/default-icons.css">
-    <link rel="stylesheet" href="assets/css/select2.min.css">
-    <link rel="stylesheet" href="assets/css/odometer.css">
-    <link rel="stylesheet" href="assets/css/aos.css">
-    <link rel="stylesheet" href="assets/css/plyr.css">
-    <link rel="stylesheet" href="assets/css/spacing.css">
-    <link rel="stylesheet" href="assets/css/tg-cursor.css">
-    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/animate.min.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/flaticon-skillgro.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/flaticon-skillgro-new.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/default-icons.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/select2.min.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/odometer.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/aos.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/plyr.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/spacing.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/tg-cursor.css">
+    <link rel="stylesheet" href="https://www.ambedkariti.com/assets/css/main.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" rel="stylesheet">
 
     <style>
@@ -135,27 +135,27 @@
     @include('components.footer')
 
     <!-- JS here -->
-    <script src="assets/js/vendor/jquery-3.6.0.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/vendor/jquery-3.6.0.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
-    <script src="assets/js/bootstrap.min.js"></script>
-    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
-    <script src="assets/js/jquery.magnific-popup.min.js"></script>
-    <script src="assets/js/jquery.odometer.min.js"></script>
-    <script src="assets/js/jquery.appear.js"></script>
-    <script src="assets/js/tween-max.min.js"></script>
-    <script src="assets/js/select2.min.js"></script>
-    <script src="assets/js/swiper-bundle.min.js"></script>
-    <script src="assets/js/jquery.marquee.min.js"></script>
-    <script src="assets/js/tg-cursor.min.js"></script>
-    <script src="assets/js/vivus.min.js"></script>
-    <script src="assets/js/ajax-form.js"></script>
-    <script src="assets/js/svg-inject.min.js"></script>
-    <script src="assets/js/jquery.circleType.js"></script>
-    <script src="assets/js/jquery.lettering.min.js"></script>
-    <script src="assets/js/plyr.min.js"></script>
-    <script src="assets/js/wow.min.js"></script>
-    <script src="assets/js/aos.js"></script>
-    <script src="assets/js/main.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/bootstrap.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/jquery.odometer.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/jquery.appear.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/tween-max.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/select2.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/swiper-bundle.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/jquery.marquee.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/tg-cursor.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/vivus.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/ajax-form.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/svg-inject.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/jquery.circleType.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/jquery.lettering.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/plyr.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/wow.min.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/aos.js"></script>
+    <script src="https://www.ambedkariti.com/assets/js/main.js"></script>
     
     @stack('scripts')
     

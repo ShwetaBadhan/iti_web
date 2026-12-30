@@ -6,14 +6,14 @@
                <div class="row">
                    <div class="col-lg-6">
                        <ul class="tg-header__top-info list-wrap">
-                           <li><img src="assets/img/icons/map_marker.svg" alt="Icon"> <span>
+                           <li><img src="https://www.ambedkariti.com/assets/img/icons/map_marker.svg" alt="Icon"> <span>
                                    @if (isset($settings) && $settings->address)
                                        {{ $settings->address }}
                                    @else
                                        Chandan Nagar, Kartarpur Distt | Jalandhar.
                                    @endif
                                </span></li>
-                           <li><img src="assets/img/icons/envelope.svg" alt="Icon"> <a
+                           <li><img src="https://www.ambedkariti.com/assets/img/icons/envelope.svg" alt="Icon"> <a
                                    href="mailto:info@ambedkariti.com">
                                    @if (isset($settings) && $settings->email)
                                        {{ $settings->email }}
@@ -72,7 +72,7 @@
                                                alt="{{ $settings->site_name ?? 'Logo' }}">
                                        @else
                                            {{-- ✅ Fallback Default Logo --}}
-                                           <img src="assets/img/logo/logo-iti.png" style="width: 220px;" alt="Logo">
+                                           <img src="https://www.ambedkariti.com/assets/img/logo/logo-iti.png" style="width: 220px;" alt="Logo">
                                        @endif
                                    </a>
                                </div>

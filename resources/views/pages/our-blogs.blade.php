@@ -44,7 +44,7 @@
                                 <div class="blog__post-item-six shine__animate-item">
                                     <div class="blog__post-thumb-six">
                                         {{-- ✅ Dynamic Link & Image --}}
-                                        <a href="{{ route('blog.details', $blog->slug) }}" class="shine__animate-link">
+                                        <a href="{{ route('blog-details', $blog->slug) }}" class="shine__animate-link">
                                             <img src="{{ asset('storage/' . $blog->image) }}" alt="{{ $blog->title }}">
                                         </a>
                                     </div>
@@ -54,14 +54,14 @@
                                                 {{-- ✅ Dynamic Date --}}
                                                 <li><i class="flaticon-calendar"></i>{{ $blog->created_at->format('d F, Y') }}</li>
                                                 {{-- ✅ Dynamic Author --}}
-                                                <li><i class="flaticon-user-1"></i>by <a href="{{ route('blog.details', $blog->slug) }}">{{ $blog->author ?? 'Admin' }}</a></li>
+                                                <li><i class="flaticon-user-1"></i>by <a href="{{ route('blog-details', $blog->slug) }}">{{ $blog->author ?? 'Admin' }}</a></li>
                                             </ul>
                                         </div>
                                         {{-- ✅ Dynamic Title --}}
                                         <h2 class="title">
-                                            <a href="{{ route('blog.details', $blog->slug) }}">{{ $blog->title }}</a>
+                                            <a href="{{ route('blog-details', $blog->slug) }}">{{ $blog->title }}</a>
                                         </h2>
-                                        <a href="{{ route('blog.details', $blog->slug) }}" class="btn arrow-btn">
+                                        <a href="{{ route('blog-details', $blog->slug) }}" class="btn arrow-btn">
                                             Read More <img src="assets/img/icons/right_arrow.svg" alt="" class="injectable">
                                         </a>
                                     </div>
